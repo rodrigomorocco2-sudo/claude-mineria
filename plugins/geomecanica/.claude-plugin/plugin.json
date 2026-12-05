@@ -1,0 +1,6 @@
+{
+  "name": "geomecanica",
+  "version": "0.1.0",
+  "description": "Clasificación geomecánica del macizo rocoso: RMR89, Q de Barton, GSI y Hoek-Brown 2002, con informe paso a paso.",
+  "license": "MIT"
+}

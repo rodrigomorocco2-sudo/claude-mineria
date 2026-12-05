@@ -1,0 +1,32 @@
+{
+  "proyecto": "Galería de ejemplo, nivel 3250",
+  "ubicacion": "Progresiva 0+120, andesita fracturada (datos ficticios)",
+  "rmr": {
+    "ucs_mpa": 80,
+    "rqd": 65,
+    "espaciado_m": 0.35,
+    "persistencia_m": 2.5,
+    "apertura_mm": 0.5,
+    "rugosidad": "ligeramente rugosa",
+    "relleno": "duro <5mm",
+    "meteorizacion": "ligera",
+    "agua": "humedo",
+    "orientacion": "regular",
+    "obra": "tuneles"
+  },
+  "q": {
+    "rqd": 65,
+    "jn": 9,
+    "jr": 1.5,
+    "ja": 2,
+    "jw": 1,
+    "srf": 1,
+    "esr": 1.6,
+    "luz_m": 4
+  },
+  "hoek_brown": {
+    "sigci_mpa": 80,
+    "mi": 25,
+    "d": 0.8
+  }
+}

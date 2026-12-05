@@ -12,6 +12,7 @@ Las herramientas de IA casi no tienen nada pensado para minería, y menos en esp
 
 | Plugin | Qué hace |
 |---|---|
+| **geomecanica** *(nuevo)* | Clasifica el macizo rocoso con **RMR89**, **Q de Barton** y **GSI**, y calcula los parámetros de **Hoek-Brown 2002** (mb, s, a, resistencia y módulo del macizo). El informe muestra cada parámetro, su puntaje y la fórmula, para entender el resultado y no solo copiarlo. Incluye tablas de Jn, Jr, Ja, Jw, SRF, ESR, mi y D, y pruebas automáticas. [Ver informe de ejemplo](plugins/geomecanica/skills/clasificacion-geomecanica/ejemplos/informe-ejemplo.md). |
 | **informes-academicos** | Genera informes universitarios en Word (.docx) con formato APA 7: portada, tabla de contenido, Times New Roman 12, interlineado doble, figuras y tablas numeradas con nota, diagramas nativos de Word y referencias con sangría francesa. Tú das el contenido en JSON; el script arma el documento. |
 | **anatomia-minera** | Dibuja métodos de explotación (corte y relleno, sublevel stoping, shrinkage, square set) como maquetas isométricas interactivas. En modo simulador cambias dimensiones, roca, equipos y turnos, y ves el ciclo de minado y la producción. |
 | **mineria-estudio** | Convierte PDFs escaneados o de diapositivas en informes con OCR en español y figuras recortadas; crea el plan de proyectos grandes; y consulta a Gemini como segunda opinión, siempre con permiso previo. |
@@ -24,10 +25,10 @@ En Claude Code:
 
 ```
 /plugin marketplace add rodrigomorocco2-sudo/claude-mineria
-/plugin install informes-academicos@claude-mineria
+/plugin install geomecanica@claude-mineria
 ```
 
-Cambia `informes-academicos` por el plugin que quieras. Después pide en lenguaje normal, por ejemplo: *"hazme un informe APA sobre voladura controlada"*.
+Cambia `geomecanica` por el plugin que quieras. Después pide en lenguaje normal, por ejemplo: *"calcula el RMR y el Q de este mapeo"* o *"hazme un informe APA sobre voladura controlada"*.
 
 ### Requisitos
 
@@ -60,10 +61,19 @@ MIT. Ver [LICENSE](LICENSE).
 
 ---
 
+## Hoja de ruta: geomecánica y geotecnia
+
+- [x] Clasificación del macizo: RMR89, Q, GSI y Hoek-Brown 2002
+- [ ] Criterio de Mohr-Coulomb equivalente y envolventes de falla
+- [ ] Estabilidad de taludes y análisis cinemático (planar, cuña, volteo)
+- [ ] Gráfico de estabilidad para tajeos (Mathews / Potvin) y recomendaciones de sostenimiento
+- [ ] Comparación de resultados con FLAC2D y software de Rocscience
+
 ## English
 
 **An open AI toolkit for Mining Engineering.** Claude Code plugins that automate everyday work for Spanish-speaking mining students and engineers:
 
+- **geomecanica** *(new)*: rock mass classification (RMR89, Barton's Q, GSI) and Hoek-Brown 2002 parameters, with a step-by-step report and unit tests.
 - **informes-academicos**: APA 7 university reports in Word, from a JSON outline.
 - **anatomia-minera**: interactive isometric figures and simulators of underground mining methods.
 - **mineria-estudio**: scanned PDF to report with Spanish OCR, project planning, optional Gemini second opinion.

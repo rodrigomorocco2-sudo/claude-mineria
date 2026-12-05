@@ -1,15 +1,42 @@
 {
   "name": "claude-mineria",
-  "owner": { "name": "rodrigomorocco2-sudo" },
+  "owner": {
+    "name": "rodrigomorocco2-sudo"
+  },
   "metadata": {
     "description": "Kit abierto de IA para Ingeniería de Minas: informes APA, figuras isométricas de métodos de minado, apuntes y conexión con software minero.",
-    "version": "0.1.0"
+    "version": "0.2.0"
   },
   "plugins": [
-    { "name": "informes-academicos", "source": "./plugins/informes-academicos", "description": "Informes universitarios en Word con formato APA 7 (portada, índice, figuras, tablas y referencias)." },
-    { "name": "anatomia-minera", "source": "./plugins/anatomia-minera", "description": "Figuras isométricas interactivas y simuladores de métodos de explotación minera." },
-    { "name": "mineria-estudio", "source": "./plugins/mineria-estudio", "description": "Herramientas de estudio: PDF escaneado a informe, proyectos grandes, consulta a Gemini." },
-    { "name": "obsidian-apuntes", "source": "./plugins/obsidian-apuntes", "description": "Plantillas y herramientas de apuntes de minería en Obsidian (Mohr, taludes, PDF)." },
-    { "name": "deswik", "source": "./plugins/deswik", "description": "Servidor MCP experimental para controlar Deswik.CAD desde Claude." }
+    {
+      "name": "geomecanica",
+      "source": "./plugins/geomecanica",
+      "description": "Clasificación geomecánica: RMR89, Q de Barton, GSI y Hoek-Brown 2002 con informe paso a paso."
+    },
+    {
+      "name": "informes-academicos",
+      "source": "./plugins/informes-academicos",
+      "description": "Informes universitarios en Word con formato APA 7 (portada, índice, figuras, tablas y referencias)."
+    },
+    {
+      "name": "anatomia-minera",
+      "source": "./plugins/anatomia-minera",
+      "description": "Figuras isométricas interactivas y simuladores de métodos de explotación minera."
+    },
+    {
+      "name": "mineria-estudio",
+      "source": "./plugins/mineria-estudio",
+      "description": "Herramientas de estudio: PDF escaneado a informe, proyectos grandes, consulta a Gemini."
+    },
+    {
+      "name": "obsidian-apuntes",
+      "source": "./plugins/obsidian-apuntes",
+      "description": "Plantillas y herramientas de apuntes de minería en Obsidian (Mohr, taludes, PDF)."
+    },
+    {
+      "name": "deswik",
+      "source": "./plugins/deswik",
+      "description": "Servidor MCP experimental para controlar Deswik.CAD desde Claude."
+    }
   ]
 }
