@@ -1,0 +1,6 @@
+{
+  "name": "mineria-estudio",
+  "version": "1.0.0",
+  "description": "Paquete de estudio para Ingeniería de Minas: convierte PDFs escaneados en informes APA, crea proyectos grandes y consulta a Gemini con permiso previo.",
+  "license": "MIT"
+}

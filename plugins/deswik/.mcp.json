@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "deswik": {
+      "command": "python",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/server/server.py"],
+      "env": { "DESWIK_BRIDGE_DLL": "${DESWIK_BRIDGE_DLL}" }
+    }
+  }
+}

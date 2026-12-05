@@ -1,0 +1,15 @@
+{"portada":{"universidad":"Universidad Nacional de San Agustín de Arequipa","facultad":"Facultad de Geología, Geofísica y Minas","titulo":"Informe de prueba de la skill","curso":"Ingeniería de Rocas 1","docente":"Ing. Ejemplo","autores":["Apellido Apellido, Nombre","Pérez Díaz, Ana María"],"lugar":"Arequipa – Perú","anio":2026},
+"bloques":[
+{"tipo":"h1","texto":"Introducción"},
+{"tipo":"p","texto":"La caracterización de la roca intacta es fundamental (Hoek y Brown, 1997). La densidad se expresa en g/cm^3^ y el agua como H~2~O, con **negrita** y *cursiva*."},
+{"tipo":"p","texto":"Segundo párrafo para verificar la sangría de primera línea y el interlineado doble en todo el texto del informe."},
+{"tipo":"h1","texto":"2. Objetivos","nueva_pagina":true},
+{"tipo":"h2","texto":"2.1. Objetivo general"},
+{"tipo":"p","texto":"Determinar las propiedades físicas de las muestras."},
+{"tipo":"h2","texto":"2.2. Objetivos específicos"},
+{"tipo":"lista","items":["Obtener muestras representativas.","Determinar el contenido de humedad."]},
+{"tipo":"h3","texto":"2.2.1. Subnivel"},
+{"tipo":"figura","titulo":"Figura de prueba tomada del informe original","imagen":"fig.png","ancho_cm":12,"nota":"Elaborada a partir del informe original."},
+{"tipo":"tabla","titulo":"Contenido de humedad – muestras D3 y D4","encabezados":["N.°","Característica","Muestra D3","Muestra D4","Promedio"],"anchos":[0.8,3,2,2,2.2],"filas":[["1","Peso húmedo (g)","72,63","70,10","71,37"],["2","Peso seco (g)","72,00","69,50","70,75"],["3","Humedad (%)","0,87","0,86","0,87"]],"nota":"Valores obtenidos por pesada directa."},
+{"tipo":"referencias","items":["Hoek, E. y Brown, E. T. (1997). Practical estimates of rock mass strength. *International Journal of Rock Mechanics and Mining Sciences, 34*(8), 1165–1186.","Bieniawski, Z. T. (1989). *Engineering rock mass classifications*. John Wiley & Sons."]}
+]}

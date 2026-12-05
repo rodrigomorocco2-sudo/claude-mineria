@@ -1,0 +1,6 @@
+{
+  "name": "obsidian-apuntes",
+  "version": "0.1.0",
+  "description": "Sistema de apuntes de Ingeniería de Minas en Obsidian: plantillas, CSS a dos columnas, círculo de Mohr, taludes y exportación a PDF.",
+  "license": "MIT"
+}

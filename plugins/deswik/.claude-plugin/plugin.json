@@ -1,0 +1,6 @@
+{
+  "name": "deswik",
+  "version": "0.1.0",
+  "description": "Servidor MCP experimental para Deswik.CAD: capas, polilíneas, sólidos y taladros desde Claude.",
+  "license": "MIT"
+}

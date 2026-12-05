@@ -1,0 +1,6 @@
+{
+  "name": "anatomia-minera",
+  "version": "0.1.0",
+  "description": "Figuras isométricas SVG interactivas y simuladores de métodos de explotación minera (corte y relleno, sublevel, shrinkage, square set).",
+  "license": "MIT"
+}

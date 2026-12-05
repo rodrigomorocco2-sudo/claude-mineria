@@ -1,0 +1,6 @@
+{
+  "name": "informes-academicos",
+  "version": "0.1.0",
+  "description": "Informes universitarios en Word con formato APA 7: portada, tabla de contenido, figuras y tablas numeradas, diagramas nativos de Word y referencias.",
+  "license": "MIT"
+}

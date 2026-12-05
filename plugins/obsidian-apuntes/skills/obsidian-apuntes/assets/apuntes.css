@@ -1,0 +1,135 @@
+/* Estilo de apuntes: sobrio, estilo artículo. Solo el título principal lleva color. */
+
+/* El tema Retroma pinta títulos y negritas con variables: las anulo (también en PDF) */
+body, body.theme-light, body.theme-dark {
+  --h2-color: var(--text-normal) !important;
+  --h3-color: var(--text-normal) !important;
+  --h4-color: var(--text-normal) !important;
+  --h5-color: var(--text-normal) !important;
+  --h6-color: var(--text-normal) !important;
+  --bold-color: var(--text-normal) !important;
+  --callout-title-color: var(--text-normal) !important;
+}
+.markdown-rendered .callout-title, .markdown-rendered .callout-title-inner,
+.markdown-rendered h2, .markdown-rendered h3, .markdown-rendered h4 {
+  color: var(--text-normal) !important;
+}
+.markdown-rendered .callout-content, .markdown-rendered .callout-content p {
+  color: var(--text-normal) !important;
+}
+
+/* Título principal: rojo con subrayado */
+.markdown-rendered h1, .cm-s-obsidian .HyperMD-header-1 {
+  color: #c0242f;
+  border-bottom: 2px solid #c0242f;
+  padding-bottom: 0.15em;
+}
+/* Resto de títulos: negrita, sin color */
+.markdown-rendered h2, .markdown-rendered h3, .markdown-rendered h4,
+.cm-s-obsidian .HyperMD-header-2, .cm-s-obsidian .HyperMD-header-3 {
+  color: var(--text-normal);
+  font-weight: 700;
+}
+.markdown-rendered h2, .cm-s-obsidian .HyperMD-header-2 {
+  border-bottom: 1px solid var(--background-modifier-border);
+  padding-bottom: 0.1em;
+}
+/* Negrita sin color (el tema la pinta de otro color) */
+.markdown-rendered strong, .cm-s-obsidian .cm-strong {
+  color: inherit;
+}
+
+/* Cuadros de aviso: todos en gris, solo cambia el icono */
+.markdown-rendered .callout[data-callout] {
+  --callout-color: 110, 110, 110;
+  --callout-title-color: var(--text-normal);
+  background-color: rgba(110, 110, 110, 0.08);
+}
+.callout[data-callout="definicion"] { --callout-icon: lucide-book-open; }
+.callout[data-callout="formula"]    { --callout-icon: lucide-sigma; }
+.callout[data-callout="ojo"]        { --callout-icon: lucide-triangle-alert; }
+.callout[data-callout="pregunta"]   { --callout-icon: lucide-circle-help; }
+.callout[data-callout="ejemplo"]    { --callout-icon: lucide-flask-conical; }
+
+/* Texto justificado, estilo artículo */
+.markdown-rendered p { text-align: justify; }
+.markdown-rendered .math-block { margin: 0.8em 0; }
+
+/* Dos columnas: añade "cssclasses: dos-columnas" en las propiedades.
+   Solo se ve en Vista de lectura (Ctrl+E) y al exportar a PDF. */
+.dos-columnas {
+  --file-line-width: 1150px;
+}
+.dos-columnas .markdown-preview-sizer {
+  display: block !important;
+  columns: 2 !important;
+  column-count: 2 !important;
+  column-fill: balance !important;
+  column-gap: 2.2em !important;
+  column-rule: 1px solid var(--background-modifier-border) !important;
+  max-width: none !important;
+  width: 100% !important;
+}
+.dos-columnas .markdown-preview-sizer > div {
+  width: auto !important;
+  max-width: 100% !important;
+}
+/* Título y resumen a todo el ancho */
+.dos-columnas .markdown-preview-sizer > .el-h1,
+.dos-columnas .markdown-preview-sizer > .el-h1 + .el-blockquote,
+.dos-columnas .el-blockquote:has(> .callout[data-callout="abstract"]),
+.dos-columnas .inline-title,
+.dos-columnas .markdown-preview-sizer > .mod-header {
+  column-span: all;
+}
+/* Que figuras, tablas, ecuaciones y cuadros no se partan entre columnas */
+.dos-columnas .el-table,
+.dos-columnas .el-blockquote,
+.dos-columnas .el-p:has(img),
+.dos-columnas .math-block,
+.dos-columnas .callout,
+.dos-columnas .el-pre {
+  break-inside: avoid;
+}
+.dos-columnas .markdown-rendered img { max-width: 100%; }
+.dos-columnas .markdown-rendered { font-size: 0.95em; }
+
+/* Pie de figura */
+.markdown-rendered em:only-child { color: var(--text-muted); font-size: 0.9em; }
+
+/* Exportar a PDF: fondo blanco, texto negro, columnas dentro de la hoja */
+@media print {
+  body, .print, .print .markdown-preview-view, .markdown-rendered {
+    background: #fff !important;
+    color: #000 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  /* En PDF, todas las notas salen en dos columnas (no depende de cssclasses) */
+  html body .print .markdown-preview-sizer,
+  html body .dos-columnas .markdown-preview-sizer {
+    display: block !important;
+    columns: 2 !important;
+    column-count: 2 !important;
+    column-gap: 2em !important;
+    column-rule: 1px solid #bbb !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    padding: 0 !important;
+  }
+  html body .print .markdown-preview-sizer > .el-h1,
+  html body .print .markdown-preview-sizer > .el-h1 + .el-blockquote,
+  html body .print .el-blockquote:has(> .callout[data-callout="abstract"]) {
+    column-span: all;
+  }
+  html body .print .el-table, html body .print .el-blockquote,
+  html body .print .math-block, html body .print .callout,
+  html body .print .el-p:has(img), html body .print .el-pre {
+    break-inside: avoid;
+  }
+  .markdown-rendered table { box-shadow: none !important; border: 1px solid #999 !important; }
+  .markdown-rendered th, .markdown-rendered td { background: #fff !important; color: #000 !important; }
+  .markdown-rendered th { font-weight: 700; }
+  .markdown-rendered { font-size: 10pt; }
+  .markdown-rendered .callout[data-callout] { background-color: #f4f4f4 !important; }
+}
